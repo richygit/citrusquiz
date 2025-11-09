@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citrus Quiz - Guess the Hybrid!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍊 Citrus Hybrid Quiz</h1>
+            <p class="subtitle">Can you guess what fruit is created when two citrus fruits are crossed?</p>
+        </header>
+
+        <div class="score-board">
+            <div class="score-item">
+                <span class="score-label">Score:</span>
+                <span class="score-value" id="score">0</span>
+            </div>
+            <div class="score-item">
+                <span class="score-label">Total:</span>
+                <span class="score-value" id="total">0</span>
+            </div>
+            <div class="score-item">
+                <span class="score-label">Accuracy:</span>
+                <span class="score-value" id="accuracy">0%</span>
+            </div>
+        </div>
+
+        <div class="quiz-card" id="quizCard">
+            <div class="question-section">
+                <h2 class="question-text" id="questionText">What fruit is created when you cross:</h2>
+                <div class="parent-fruits">
+                    <span class="parent-fruit" id="parent1"></span>
+                    <span class="cross-symbol">×</span>
+                    <span class="parent-fruit" id="parent2"></span>
+                </div>
+            </div>
+
+            <div class="options-section" id="optionsSection">
+                <!-- Options will be generated here -->
+            </div>
+
+            <div class="feedback" id="feedback"></div>
+        </div>
+
+        <div class="navigation">
+            <a href="tree.html" class="nav-link">🌳 View Citrus Family Tree</a>
+        </div>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
+
